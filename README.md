@@ -107,6 +107,36 @@ docker run -p 8000:8000 respiratory-risk
    Screenshot a green run for your report.
 6. When a model is promoted, the image appears under your repo's **Packages** (`ghcr.io/<you>/<repo>`).
 
+## Labeled-batch monitoring and candidate retraining
+
+`src/monitor_retrain.py` demonstrates monitoring against a newly labeled batch. The checked-in
+`data/incoming_batch.csv` is an offline replay of labeled dates after the committed champion's
+training cutoff, so the champion has not trained on those rows. A live batch uses the same columns:
+`date`, the ten daily air-quality/weather fields, and `target` (`0` Low, `1` Moderate, `2` High).
+Dates act as record IDs; missing values and duplicate dates are rejected, and supplied labels are
+checked against this project's rule-based label when the historical context is available.
+
+Run the assessment workflow with:
+
+```bash
+python -m src.monitor_retrain --batch data/incoming_batch.csv
+```
+
+The workflow reports the batch size and class distribution, evaluates the champion, adds the older
+part of the batch to the existing training rows, and trains a separate candidate. The latest 21
+eligible batch rows (or one third of a smaller batch, with a minimum of 10) remain outside candidate
+training and are used as a chronological holdout for both models. It records accuracy, macro
+precision, macro recall, macro F1, and per-class scores in `reports/assessment_workflow.json` and
+`reports/assessment_workflow.md`. Candidate artifacts are saved under `models/candidates/<run-id>/`.
+
+Macro F1 is the gate metric because it weights Low, Moderate, and High risk classes equally. A
+candidate is eligible only when its macro F1 strictly beats the champion's score on that same
+holdout by `MIN_IMPROVEMENT`. The decision is recorded in the report and MLflow experiment
+`respiratory-risk-monitoring` when MLflow is available. By default, the candidate is never installed
+over the champion; add `--promote` to promote it only after the report records an eligible decision.
+
+This assessment uses the project's rule-based risk proxy as its label, not a clinical outcome.
+
 ## Design decisions & honest limitations
 
 - **Why a gate?** A daily retrain can produce a worse model by chance. The champion/challenger gate

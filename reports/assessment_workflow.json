@@ -1,0 +1,98 @@
+{
+  "run_id": "20261120T051414Z",
+  "run_at": "2026-11-20T05:14:14+00:00",
+  "batch_path": "data/incoming_batch.csv",
+  "batch_rows": 60,
+  "data_quality": {
+    "rows": 60,
+    "columns": 12,
+    "duplicate_date_ids": 0,
+    "missing_values": {},
+    "date_start": "2026-09-20",
+    "date_end": "2026-11-18",
+    "target_distribution": {
+      "Low": 0,
+      "Moderate": 25,
+      "High": 35
+    }
+  },
+  "target_distribution": {
+    "Low": 0,
+    "Moderate": 25,
+    "High": 35
+  },
+  "champion_training_cutoff": "2026-09-19",
+  "candidate_training_rows": 312,
+  "training_rows": 312,
+  "evaluation_rows": 20,
+  "evaluation_start": "2026-10-30",
+  "evaluation_end": "2026-11-18",
+  "candidate_model": "hist_gradient_boosting",
+  "cross_validation_f1_macro": {
+    "random_forest": 0.4889759473197712,
+    "hist_gradient_boosting": 0.5102443161374047
+  },
+  "metrics": {
+    "champion": {
+      "accuracy": 0.8,
+      "precision_macro": 0.4761904761904762,
+      "recall_macro": 0.5208333333333334,
+      "f1_macro": 0.48888888888888893,
+      "per_class": {
+        "Low": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Moderate": {
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1-score": 0.6,
+          "support": 4.0
+        },
+        "High": {
+          "precision": 0.9285714285714286,
+          "recall": 0.8125,
+          "f1-score": 0.8666666666666667,
+          "support": 16.0
+        }
+      }
+    },
+    "candidate": {
+      "accuracy": 0.65,
+      "precision_macro": 0.3333333333333333,
+      "recall_macro": 0.3333333333333333,
+      "f1_macro": 0.3321385902031063,
+      "per_class": {
+        "Low": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Moderate": {
+          "precision": 0.2,
+          "recall": 0.25,
+          "f1-score": 0.2222222222222222,
+          "support": 4.0
+        },
+        "High": {
+          "precision": 0.8,
+          "recall": 0.75,
+          "f1-score": 0.7741935483870968,
+          "support": 16.0
+        }
+      }
+    }
+  },
+  "gate_metric": "f1_macro",
+  "min_improvement": 0.0,
+  "eligible_for_promotion": false,
+  "decision": "retain_champion",
+  "decision_reason": "Candidate macro F1 (0.3321) does not exceed champion macro F1 (0.4889) plus the required margin (0.0000).",
+  "promoted": false,
+  "candidate_artifact": "models/candidates/20261120T051414Z/model.joblib",
+  "mlflow_run_id": null,
+  "mlflow_status": "skipped_not_installed"
+}

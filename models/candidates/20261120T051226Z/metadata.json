@@ -1,0 +1,36 @@
+{
+  "run_id": "20261120T051226Z",
+  "run_at": "2026-11-20T05:12:26+00:00",
+  "selected_model": "hist_gradient_boosting",
+  "cv_f1_macro": {
+    "random_forest": 0.4889759473197712,
+    "hist_gradient_boosting": 0.5102443161374047
+  },
+  "training_rows": 312,
+  "training_end": "2026-10-29",
+  "evaluation_start": "2026-10-30",
+  "evaluation_end": "2026-11-18",
+  "features": [
+    "pm2_5_mean",
+    "pm10_mean",
+    "o3_max",
+    "no2_mean",
+    "temp_mean",
+    "temp_min",
+    "temp_max",
+    "humidity_mean",
+    "wind_mean",
+    "precip_sum",
+    "score_today",
+    "pm2_5_lag1",
+    "pm2_5_roll3",
+    "pm2_5_roll7",
+    "month_sin",
+    "month_cos"
+  ],
+  "classes": [
+    "Low",
+    "Moderate",
+    "High"
+  ]
+}
