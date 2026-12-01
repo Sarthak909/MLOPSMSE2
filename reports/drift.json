@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T10:13:48+00:00",
+  "checked_at": "2026-12-01T17:48:34+00:00",
   "window_days": 45,
   "seasonal_reference": false,
   "reference_rows": 273,
@@ -8,72 +8,72 @@
   "features": {
     "pm2_5_mean": {
       "ks_pvalue": 0.0944,
-      "psi": 1.096,
+      "psi": 1.108,
       "drifted": false
     },
     "pm10_mean": {
       "ks_pvalue": 0.0,
-      "psi": 4.325,
+      "psi": 4.347,
       "drifted": true
     },
     "o3_max": {
-      "ks_pvalue": 0.0501,
-      "psi": 0.248,
+      "ks_pvalue": 0.0225,
+      "psi": 0.269,
       "drifted": false
     },
     "no2_mean": {
       "ks_pvalue": 0.0,
-      "psi": 3.759,
+      "psi": 3.888,
       "drifted": true
     },
     "temp_mean": {
       "ks_pvalue": 0.0,
-      "psi": 6.846,
+      "psi": 6.841,
       "drifted": true
     },
     "temp_min": {
       "ks_pvalue": 0.0,
-      "psi": 5.395,
+      "psi": 6.02,
       "drifted": true
     },
     "temp_max": {
       "ks_pvalue": 0.0,
-      "psi": 4.491,
+      "psi": 4.479,
       "drifted": true
     },
     "humidity_mean": {
       "ks_pvalue": 0.0014,
-      "psi": 2.424,
+      "psi": 2.98,
       "drifted": true
     },
     "wind_mean": {
       "ks_pvalue": 0.0,
-      "psi": 2.144,
+      "psi": 2.759,
       "drifted": true
     },
     "precip_sum": {
-      "ks_pvalue": 0.0048,
-      "psi": 0.815,
+      "ks_pvalue": 0.0017,
+      "psi": 0.861,
       "drifted": true
     },
     "score_today": {
       "ks_pvalue": 0.5059,
-      "psi": 0.522,
+      "psi": 0.48,
       "drifted": false
     },
     "pm2_5_lag1": {
       "ks_pvalue": 0.0944,
-      "psi": 1.719,
+      "psi": 1.11,
       "drifted": false
     },
     "pm2_5_roll3": {
-      "ks_pvalue": 0.2715,
-      "psi": 1.75,
+      "ks_pvalue": 0.1501,
+      "psi": 1.796,
       "drifted": false
     },
     "pm2_5_roll7": {
       "ks_pvalue": 0.0064,
-      "psi": 2.612,
+      "psi": 2.605,
       "drifted": true
     }
   }
