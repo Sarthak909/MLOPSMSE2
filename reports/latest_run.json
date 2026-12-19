@@ -1,13 +1,13 @@
 {
-  "run_at": "2026-12-18T06:56:52+00:00",
-  "n_rows": 360,
-  "n_train": 300,
+  "run_at": "2026-12-19T06:42:46+00:00",
+  "n_rows": 361,
+  "n_train": 301,
   "n_holdout": 60,
-  "train_end": "2026-10-17",
-  "holdout_end": "2026-12-16",
+  "train_end": "2026-10-18",
+  "holdout_end": "2026-12-17",
   "cv_f1_macro": {
-    "random_forest": 0.5762374553398396,
-    "hist_gradient_boosting": 0.5431964648387191
+    "random_forest": 0.5348233366035489,
+    "hist_gradient_boosting": 0.5344385499557913
   },
   "selected_model": "random_forest",
   "challenger": {
@@ -15,9 +15,9 @@
     "accuracy": 0.7666666666666667
   },
   "champion": {
-    "f1_macro": 0.7537619699042408,
-    "accuracy": 0.8
+    "f1_macro": 0.7283176593521421,
+    "accuracy": 0.7833333333333333
   },
-  "persistence_baseline_f1": 0.7460110713122762,
+  "persistence_baseline_f1": 0.7222222222222223,
   "promoted": false
 }
