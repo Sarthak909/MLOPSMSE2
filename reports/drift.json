@@ -1,54 +1,54 @@
 {
-  "checked_at": "2026-12-23T07:37:09+00:00",
+  "checked_at": "2026-12-24T07:41:05+00:00",
   "window_days": 45,
   "seasonal_reference": true,
-  "reference_rows": 34,
+  "reference_rows": 35,
   "share_drifted": 0.214,
   "dataset_drift": false,
   "features": {
     "pm2_5_mean": {
-      "ks_pvalue": 0.9008,
-      "psi": 0.518,
+      "ks_pvalue": 0.8238,
+      "psi": 0.582,
       "drifted": false
     },
     "pm10_mean": {
-      "ks_pvalue": 0.0849,
-      "psi": 0.49,
+      "ks_pvalue": 0.1142,
+      "psi": 0.466,
       "drifted": false
     },
     "o3_max": {
-      "ks_pvalue": 0.0802,
-      "psi": 0.648,
+      "ks_pvalue": 0.0927,
+      "psi": 1.138,
       "drifted": false
     },
     "no2_mean": {
-      "ks_pvalue": 0.7399,
-      "psi": 0.107,
+      "ks_pvalue": 0.664,
+      "psi": 0.126,
       "drifted": false
     },
     "temp_mean": {
       "ks_pvalue": 0.0,
-      "psi": 5.006,
+      "psi": 4.492,
       "drifted": true
     },
     "temp_min": {
       "ks_pvalue": 0.0,
-      "psi": 4.5,
+      "psi": 4.578,
       "drifted": true
     },
     "temp_max": {
       "ks_pvalue": 0.0,
-      "psi": 2.184,
+      "psi": 2.002,
       "drifted": true
     },
     "humidity_mean": {
-      "ks_pvalue": 0.025,
-      "psi": 1.862,
+      "ks_pvalue": 0.0291,
+      "psi": 1.396,
       "drifted": false
     },
     "wind_mean": {
-      "ks_pvalue": 0.1625,
-      "psi": 1.342,
+      "ks_pvalue": 0.2578,
+      "psi": 1.173,
       "drifted": false
     },
     "precip_sum": {
@@ -58,22 +58,22 @@
     },
     "score_today": {
       "ks_pvalue": 1.0,
-      "psi": 0.005,
+      "psi": 0.004,
       "drifted": false
     },
     "pm2_5_lag1": {
-      "ks_pvalue": 0.7572,
-      "psi": 0.606,
+      "ks_pvalue": 0.8643,
+      "psi": 0.52,
       "drifted": false
     },
     "pm2_5_roll3": {
-      "ks_pvalue": 0.4379,
-      "psi": 1.059,
+      "ks_pvalue": 0.5693,
+      "psi": 0.933,
       "drifted": false
     },
     "pm2_5_roll7": {
-      "ks_pvalue": 0.1269,
-      "psi": 1.065,
+      "ks_pvalue": 0.0927,
+      "psi": 1.031,
       "drifted": false
     }
   }
