@@ -1,54 +1,54 @@
 {
-  "checked_at": "2026-12-27T07:34:26+00:00",
+  "checked_at": "2026-12-28T08:34:29+00:00",
   "window_days": 45,
   "seasonal_reference": true,
-  "reference_rows": 38,
+  "reference_rows": 39,
   "share_drifted": 0.214,
   "dataset_drift": false,
   "features": {
     "pm2_5_mean": {
-      "ks_pvalue": 0.539,
-      "psi": 0.479,
+      "ks_pvalue": 0.4939,
+      "psi": 0.651,
       "drifted": false
     },
     "pm10_mean": {
-      "ks_pvalue": 0.1719,
-      "psi": 0.361,
+      "ks_pvalue": 0.2344,
+      "psi": 0.362,
       "drifted": false
     },
     "o3_max": {
-      "ks_pvalue": 0.1772,
-      "psi": 1.378,
+      "ks_pvalue": 0.1795,
+      "psi": 1.423,
       "drifted": false
     },
     "no2_mean": {
-      "ks_pvalue": 0.5082,
-      "psi": 0.366,
+      "ks_pvalue": 0.6366,
+      "psi": 0.202,
       "drifted": false
     },
     "temp_mean": {
       "ks_pvalue": 0.0,
-      "psi": 5.163,
+      "psi": 5.231,
       "drifted": true
     },
     "temp_min": {
       "ks_pvalue": 0.0,
-      "psi": 4.447,
+      "psi": 5.261,
       "drifted": true
     },
     "temp_max": {
-      "ks_pvalue": 0.0001,
-      "psi": 1.764,
+      "ks_pvalue": 0.0,
+      "psi": 2.359,
       "drifted": true
     },
     "humidity_mean": {
-      "ks_pvalue": 0.0418,
-      "psi": 1.15,
+      "ks_pvalue": 0.0499,
+      "psi": 1.228,
       "drifted": false
     },
     "wind_mean": {
-      "ks_pvalue": 0.1216,
-      "psi": 0.632,
+      "ks_pvalue": 0.112,
+      "psi": 1.21,
       "drifted": false
     },
     "precip_sum": {
@@ -58,22 +58,22 @@
     },
     "score_today": {
       "ks_pvalue": 1.0,
-      "psi": 0.017,
+      "psi": 0.026,
       "drifted": false
     },
     "pm2_5_lag1": {
-      "ks_pvalue": 0.539,
-      "psi": 0.461,
+      "ks_pvalue": 0.4939,
+      "psi": 0.619,
       "drifted": false
     },
     "pm2_5_roll3": {
-      "ks_pvalue": 0.4294,
-      "psi": 0.773,
+      "ks_pvalue": 0.5339,
+      "psi": 0.756,
       "drifted": false
     },
     "pm2_5_roll7": {
-      "ks_pvalue": 0.136,
-      "psi": 0.638,
+      "ks_pvalue": 0.1674,
+      "psi": 0.745,
       "drifted": false
     }
   }
